@@ -1,5 +1,4 @@
 <div align="center">
-
   # 🚀 QuickLink
   ### Fast, Modern, and Scalable URL Shortener
 
@@ -11,7 +10,6 @@
 
   **The ultimate solution for managing and analyzing your links with style.**
 </div>
----
 
 ## 🌐 Live Demo
 
